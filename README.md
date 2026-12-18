@@ -4,7 +4,7 @@
 
 Aplicativo de desligamento programado para Windows 10 e 11 (64 bits). O instalador é independente e não exige Python nem acesso ao repositório privado.
 
-1. Baixe o executável pelo link acima.
+1. Baixe o executável pelo link acima. Na página Releases, procure a seção **Assets** e selecione `CPU_SHUTDOW_Setup.exe`. Os itens **Source code (zip)** e **Source code (tar.gz)** são arquivos automáticos do GitHub e não contêm o instalador.
 2. Execute o instalador e siga as instruções.
 3. Abra o CPU SHUTDOW pelo ícone na bandeja do Windows.
 
